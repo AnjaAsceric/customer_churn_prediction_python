@@ -67,19 +67,19 @@ Due to class imbalance, accuracy alone was not considered sufficient for evaluat
 
 ### Churn Rate by Contract Type
 
-![Churn by Contract Type](chart_churn_by_contract_type.webp)
+![Churn by Contract Type](Charts/chart_churn_by_contract_type.webp)
 
 Customers with month-to-month contracts demonstrated substantially higher churn rates than customers with longer-term contracts.
 
 ### Churn Rate by Internet Service Type
 
-![Churn by Internet Service](chart_churn_by_internet_service.webp)
+![Churn by Internet Service](Charts/chart_churn_by_internet_service.webp)
 
 Fibre-optic internet customers demonstrated higher observed churn rates than customers using DSL or no internet service.
 
 ### Customer Churn Distribution
 
-![Customer Churn Distribution](chart_churn_distribution.webp)
+![Customer Churn Distribution](Charts/chart_churn_distribution.webp)
 
 The distribution illustrates the class imbalance present in the dataset.
 
